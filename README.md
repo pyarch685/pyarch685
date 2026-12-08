@@ -14,4 +14,4 @@ I'm a registered professional architect with 25+ years of built-environment expe
 
 **Stack:** Python · Revit API · pyRevit · MCP servers · AutoCAD · Lovable (React, TypeScript, Supabase) · Git
 
-📫 [malama@virtual-site.co.za](mailto:malama@virtual-site.co.za) · +27 76 704 9969
+📫 [malama@virtual-site.co.za](mailto:malama@virtual-site.co.za) · +27 76 704 9969 · [LinkedIn](https://www.linkedin.com/in/malama-mumba)
